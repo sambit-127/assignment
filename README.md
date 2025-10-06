@@ -1,50 +1,73 @@
-# Welcome to your Expo app 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-## Get started
+This is a React Native app built using Expo for an assignment. The app consists of two screens:
 
-1. Install dependencies
+Initial Screen: Features a WebView that renders a specified website. A notification appears on this screen; clicking it navigates to the second screen.
+Second Screen: A video player screen where a video plays automatically. Includes a custom mute/unmute button. Seeking and skipping functionalities are handled using Expo Video's built-in features.
 
-   ```bash
-   npm install
-   ```
+I followed the official Expo documentation to ensure the code is up-to-date and compatible with the latest versions.
+Challenges Faced
+During development, I encountered dependency mismatches between the node_modules folder and package.json, leading to build errors.
+Solution:
 
-2. Start the app
+Deleted the node_modules directory and package-lock.json (preserving package.json to keep the dependency list intact).
+Ran npm install to reinstall dependencies fresh.
+This resolved the issues, allowing smooth development.
 
-   ```bash
-   npx expo start
-   ```
+Building the App
 
-In the output, you'll find options to open the app in a
+For local testing, I used development builds via EAS: eas build --profile development.
+Once verified, I generated a preview build: eas build --profile preview --platform android to create a shareable APK.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+The APK is available for download and testing (shared separately).
+Getting Started
+To run the code yourself:
+Prerequisites
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Node.js and npm installed.
+Expo CLI: Install globally with npm install -g expo-cli.
+EAS CLI: Install with npm install -g eas-cli (for building).
 
-## Get a fresh project
+Installation
 
-When you're ready, run:
+Clone or download the repository.
+Navigate to the project directory.
+Install dependencies:
+textnpm install
 
-```bash
-npm run reset-project
-```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Running the App
 
-## Learn more
+Start the Expo development server:
+npx expo start
 
-To learn more about developing your project with Expo, look at the following resources:
+Options to open the app:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Android emulator (via Android Studio).
+iOS simulator (via Xcode on macOS).
+Expo Go app on a physical device (scan the QR code from the terminal).
 
-## Join the community
 
-Join our community of developers creating universal apps.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Building and Installing APK
+
+Log in to EAS: eas login.
+Build for preview (Android):
+
+eas build --profile preview --platform android
+
+Once the build completes, download the APK from the Expo dashboard.
+
+To install the shared APK:
+
+Transfer the APK to your Android device.
+Enable "Install unknown apps" in settings (if prompted).
+Open and install the APK file.
+Launch the app.
+
+Resources:
+
+Expo Documentation
+Expo Tutorial
+
+If you have any questions, feel free to reach out!2.4s

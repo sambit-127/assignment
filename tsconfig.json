@@ -1,13 +1,20 @@
 {
   "extends": "expo/tsconfig.base",
-  "compilerOptions": {
+    "compilerOptions": {
+    "skipLibCheck": true,
     "strict": true,
-    "paths": {
-      "@/*": [
-        "./*"
-      ]
-    }
+    "jsx": "react-native",
+    "moduleResolution": "bundler",
+    "allowJs": true,
+    "esModuleInterop": true,
+    "noEmit": true
   },
+  "exclude": [
+    "node_modules",              // 👈 important
+    "node_modules/expo-notifications", // optional extra safety
+    "babel.config.js",
+    "metro.config.js"
+  ],
   "include": [
     "**/*.ts",
     "**/*.tsx",
